@@ -29,6 +29,25 @@ chosen key into the right panel and runs it, so you can see the
 deniability property live: same stegotext, three different keys, three
 different sensible plaintexts.
 
+### Left Panel:
+
+<img width="639" height="307" alt="image" src="https://github.com/user-attachments/assets/c9aec677-a1d8-4b50-90ce-b0a8dafd20ec" />
+
+### Right Panel:
+
+<img width="541" height="327" alt="image" src="https://github.com/user-attachments/assets/0c8419f7-c23b-4403-905c-bbb6acdd259e" />
+
+### Fake key generation:
+
+If the wrong key is used a plausible phrase will be produced to prevent brute forcing and to give the user plausible denyability.
+
+<img width="620" height="234" alt="image" src="https://github.com/user-attachments/assets/34aa455f-8e37-4baf-8f78-f42af29184ee" />
+
+### Full GUI
+
+<img width="1181" height="534" alt="image" src="https://github.com/user-attachments/assets/8e471621-5ed8-42e5-baa0-6499ad58e3ac" />
+
+
 CLI:
 
 ```bash
