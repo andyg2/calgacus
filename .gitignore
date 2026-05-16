@@ -1,0 +1,27 @@
+# Local secrets -- HF_TOKEN lives here, never commit.
+.env
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyInstaller (run via build.py)
+build/
+dist/
+*.spec
+
+# Ephemeral run artifacts -- benchmark outputs, error captures.
+benchmark*.err
+benchmark*.json
+encrypt.err
+decrypt.err
+
+# Local-only Claude Code state.
+*.md
+!readme.md
+
+# OS noise
+.DS_Store
+Thumbs.db
